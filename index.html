@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Soha Beauty Parlour</title>
+
+  <meta name="description" content="Soha Beauty Parlour - Professional makeup, waxing, threading, hair, clean-up & more."/>
+
+  <style>
+    :root{--accent:#D97706;--teal:#0F8F8F;--text:#222;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;margin:0;color:var(--text);background:#fff}
+    a{text-decoration:none;color:inherit}
+    header{border-bottom:1px solid #eee;padding:18px;background:#fff}
+    .nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand svg{width:68px;height:68px}
+    .cta{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px}
+    .phone{background:#f7f7f7;padding:8px 12px;border-radius:10px}
+    .hero{max-width:1100px;margin:22px auto;display:flex;gap:20px;padding:0 12px;align-items:center}
+    .hero-left{flex:1}
+    .hero-right img{border-radius:12px;width:100%;height:220px;object-fit:cover}
+    main{max-width:1100px;margin:auto;padding:16px}
+    .card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,0.06);margin-top:16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #ddd;font-size:15px}
+    footer{background:#f9f9f9;padding:20px;margin-top:40px}
+    @media(max-width:700px){.hero{flex-direction:column;text-align:center}.nav{flex-direction:column;gap:12px}}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      
+      <!-- SVG LOGO -->
+      <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(60,36)">
+          <path d="M0,-24 C10,-15 18,-6 18,6 C0,2 0,2 0,24 C0,2 0,2 -18,6 C-18,-6 -10,-15 0,-24 Z"
+            fill="#F4A300" stroke="#E08A00" stroke-width="0.6"/>
+          <path d="M-30,6 C-18,2 -8,12 0,6 C-8,12 -18,18 -30,6 Z" fill="#0F8F8F"/>
+          <path d="M30,6 C18,2 8,12 0,6 C8,12 18,18 30,6 Z" fill="#0F8F8F"/>
+          <g transform="translate(0,24) scale(0.85)" stroke="#0F8F8F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <path d="M-14,2 C-2,-6 2,-6 14,2"/>
+            <path d="M-14,2 L-28,18"/>
+            <path d="M14,2 L28,18"/>
+            <circle cx="-19" cy="22" r="6" fill="#fff"/>
+            <circle cx="19" cy="22" r="6" fill="#fff"/>
+          </g>
+        </g>
+      </svg>
+
+      <div>
+        <h1 style="margin:0;font-size:18px;">Soha Beauty Parlour</h1>
+        <div style="font-size:12px;color:#666;">Vinayak Nagar Ln. 2, RK Complex, Pimple Gurav</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:12px;align-items:center">
+      <div class="phone">📞 <a href="tel:+917517258454">+91 75172 58454</a></div>
+      <a class="cta" href="#contact">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <h2>Professional Makeup & Beauty Services</h2>
+    <p>Waxing • Clean-up • Facial • Hair Wash • Hair Cut • Blow-dry • Threading</p>
+    <div style="color:#666;font-size:14px;">Rates change — contact for best price.</div>
+  </div>
+
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80">
+  </div>
+</div>
+
+<main>
+
+  <!-- SERVICES -->
+  <section class="card">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Waxing</h3><ul><li>Full Leg</li><li>Full Hand</li></ul></div>
+      <div class="card"><h3>Hair</h3><ul><li>Hair Wash</li><li>Hair Cut</li><li>Blowdry</li></ul></div>
+      <div class="card"><h3>Face</h3><ul><li>Clean-up</li><li>Facial</li><li>Make-up</li></ul></div>
+      <div class="card"><h3>Threading</h3><ul><li>Eyebrow</li><li>Upper Lip</li></ul></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="card">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1533777324565-a040eb52fac2?auto=format&fit=crop&w=800&q=60">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=60">
+      <img src="https://images.unsplash.com/photo-1500328955326-3d1a9f97c7d4?auto=format&fit=crop&w=800&q=60">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="card" id="contact">
+    <h2>Contact & Location</h2>
+
+    <div class="grid">
+      <div>
+        <p><strong>Address:</strong> Vinayak Nagar Ln. No. 2, RK Complex, Pimple Gurav, Pune</p>
+        <p><strong>Phone:</strong> <a href="tel:+917517258454">+91 75172 58454</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/917517258454" target="_blank">Message on WhatsApp</a></p>
+        <p style="color:#666;">Hours: Everyday 10:00–14:00, 16:30–20:00</p>
+      </div>
+
+      <!-- GOOGLE MAP -->
+      <div>
+        <iframe 
+          src="https://www.google.com/maps?q=Soha%20Beauty%20Parlour%20Pimple%20Gurav&output=embed"
+          width="100%" height="200" style="border:0;border-radius:8px" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- APPOINTMENT FORM -->
+    <h3 style="margin-top:12px">Book Appointment</h3>
+
+    <form onsubmit="book(event)">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="tel" id="phone" placeholder="Phone number" required>
+      <select id="service" required>
+        <option value="">Select service</option>
+        <option>Waxing</option>
+        <option>Hair Cut</option>
+        <option>Clean-up</option>
+        <option>Facial</option>
+        <option>Make-up</option>
+      </select>
+      <textarea id="notes" placeholder="Preferred date/time or notes" rows="3"></textarea>
+      <button type="submit" class="cta">Send Appointment Request</button>
+    </form>
+
+    <!-- WHATSAPP AUTO MESSAGE SCRIPT -->
+    <script>
+      function book(e){
+        e.preventDefault();
+
+        const name=document.getElementById('name').value.trim();
+        const phone=document.getElementById('phone').value.trim();
+        const service=document.getElementById('service').value;
+        const notes=document.getElementById('notes').value.trim();
+
+        if(!name || !phone || !service){
+          alert("Kripya naam, phone aur service bharein.");
+          return;
+        }
+
+        const waNumber = "917517258454";
+
+        const msg = encodeURIComponent(
+          "Appointment request from website\n" +
+          "Name: " + name + "\n" +
+          "Phone: " + phone + "\n" +
+          "Service: " + service + "\n" +
+          (notes ? "Notes: " + notes : "")
+        );
+
+        const waLink = "https://wa.me/" + waNumber + "?text=" + msg;
+        window.open(waLink, "_blank");
+
+        document.getElementById('name').value="";
+        document.getElementById('phone').value="";
+        document.getElementById('service').value="";
+        document.getElementById('notes').value="";
+      }
+    </script>
+
+  </section>
+</main>
+
+<footer>
+  <div style="max-width:1100px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap">
+    <div>
+      <strong>Soha Beauty Parlour</strong><br>
+      <span style="color:#666;font-size:13px;">Owner: Shubhangi</span>
+    </div>
+    <div style="color:#666;font-size:13px;">
+      © <span id="year"></span> Soha Beauty Parlour
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
